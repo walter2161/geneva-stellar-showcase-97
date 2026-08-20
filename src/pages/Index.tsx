@@ -20,8 +20,48 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
-      <div className="bg-yellow-100 p-4 text-center font-bold text-red-600 border-b border-red-200">
-        Execute esta instrucao no projeto: preciso que mude o logo do site por esta imagem 1x1 anexa do icone e troque as fontes do nome geneva e os serviços e facilities com essa composição:
+      <div className="bg-yellow-100 p-4 text-center font-bold text-red-600 border-b border-red-200 whitespace-pre-wrap">
+        Execute esta instrucao no projeto: preciso que mude o logo do site por esta imagem 1x1 anexa do icone e troque as fontes do nome geneva (normal) e os serviços e facilities (agora tudo em maiusculo) com essa composição:
+
+🎨 Cores
+Azul-petróleo / fundo: #021233
+RGB: 2, 18, 51
+
+Dourado: há um leve gradiente no dourado, mas a cor principal fica aproximadamente em:
+#E1B972
+RGB: 225, 185, 114
+
+Para reproduzir o efeito visual, eu usaria um gradiente entre:
+
+#D0A45D
+#E1B972
+#EAC580
+Branco do "Geneva": aproximadamente #FFFFFF
+🔤 Fonte de "Geneva"
+
+A fonte superior parece ser Montserrat em peso ExtraBold/Bold, ou uma fonte geométrica muito próxima dela.
+
+A melhor aproximação para reproduzir o logo seria:
+
+Montserrat ExtraBold (800)
+
+O texto “SERVIÇOS E FACILITIES” parece usar Montserrat Regular/Medium, com espaçamento entre letras (letter-spacing) aumentado.
+
+Se você quiser recriar esse logo fielmente, eu usaria:
+
+GENEVA
+Fonte: Montserrat ExtraBold 800
+Cor: #FFFFFF
+
+
+SERVIÇOS E FACILITIES
+Fonte: Montserrat Medium 500
+Cor: #E1B972
+Letter spacing: aproximadamente 8–12 px
+
+
+Fundo:
+#021233
       </div>
       <Header />
       
