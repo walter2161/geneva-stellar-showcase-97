@@ -18,6 +18,7 @@ export default {
 			}
 		},
 		fontFamily: {
+			sans: ['Montserrat', 'system-ui', 'sans-serif'],
 			montserrat: ['Montserrat', 'sans-serif'],
 		},
 		extend: {
