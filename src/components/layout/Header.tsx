@@ -27,21 +27,28 @@ export default function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      <nav className="glass backdrop-blur-lg">
+      <nav 
+        className="transition-all duration-300"
+        style={{
+          backgroundColor: isOnDarkSection ? '#021233' : 'hsl(var(--surface) / 0.95)',
+          backdropFilter: isOnDarkSection ? 'none' : 'blur(12px)',
+          borderBottom: `1px solid ${isOnDarkSection ? 'rgba(255,255,255,0.1)' : 'hsl(var(--border))'}`
+        }}
+      >
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             {/* Brand */}
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg overflow-hidden animate-glow">
+              <div className="w-10 h-10 rounded-lg overflow-hidden">
                 <img 
-                  src="/lovable-uploads/a71129c9-ec1f-490c-8c0b-88097ef2811c.png" 
+                  src={logoAsset.url} 
                   alt="Geneva Logo" 
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
               </div>
-              <div>
-                <h2 className={`text-xl font-bold transition-colors ${isOnDarkSection ? 'text-white' : 'text-text-primary'}`}>Geneva</h2>
-                <p className={`text-xs transition-colors ${isOnDarkSection ? 'text-white/80' : 'text-text-secondary'}`}>Serviços e Facilities</p>
+              <div className="font-montserrat">
+                <h2 className={`text-xl font-extrabold uppercase tracking-wide transition-colors ${isOnDarkSection ? 'text-white' : 'text-text-primary'}`}>Geneva</h2>
+                <small className={`block text-[10px] font-medium uppercase tracking-[0.2em] transition-colors ${isOnDarkSection ? 'text-white/90' : 'text-text-secondary'}`}>Serviços e Facilities</small>
               </div>
             </div>
 
