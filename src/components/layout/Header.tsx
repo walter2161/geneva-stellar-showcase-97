@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react"
-import { Menu, X } from "lucide-react"
+import { Menu } from "lucide-react"
 import { GenevaButton } from "@/components/ui/geneva-button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { scrollToSection, isDarkSection } from "@/lib/scroll"
+import logoAsset from "@/assets/geneva-logo-icon.png.asset.json"
 
 export default function Header() {
   const [isOnDarkSection, setIsOnDarkSection] = useState(true)
