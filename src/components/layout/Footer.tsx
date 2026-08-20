@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Instagram } from "lucide-react"
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
-import logoAsset from "@/assets/geneva-logo-icon.png.asset.json"
+
 
 export default function Footer() {
   return (
@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="flex items-center justify-center gap-3 mb-6">
           <div className="w-12 h-12 rounded-lg overflow-hidden">
             <img 
-              src={logoAsset.url} 
+              src="/geneva-logo-icon.png" 
               alt="Geneva Logo" 
               className="w-full h-full object-contain"
             />
