@@ -7,13 +7,14 @@
 @layer base {
   :root {
     /* Geneva Brand Colors */
-    --geneva-primary: 180 94% 23%;
-    --geneva-primary-dark: 180 94% 18%;
-    --geneva-accent: 174 84% 40%;
-    --geneva-light: 174 84% 60%;
+    --geneva-blue: 210 96% 11%;
+    --geneva-primary: 39 63% 67%;
+    --geneva-primary-dark: 37 56% 59%;
+    --geneva-accent: 37 56% 59%;
+    --geneva-light: 38 72% 71%;
     
     /* Text Colors */
-    --text-primary: 222 94% 8%;
+    --text-primary: 210 96% 11%;
     --text-secondary: 215 25% 27%;
     --text-muted: 220 13% 69%;
     
@@ -28,10 +29,10 @@
     --glass-backdrop: blur(10px);
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(var(--geneva-primary)), hsl(var(--geneva-accent)));
-    --gradient-hero: linear-gradient(135deg, hsl(210 50% 23%), hsl(215 50% 33%));
-    --gradient-section: linear-gradient(135deg, hsl(210 50% 23%), hsl(215 50% 33%));
-    --gradient-text: linear-gradient(135deg, hsl(var(--geneva-primary)), hsl(var(--geneva-accent)));
+    --gradient-primary: linear-gradient(135deg, hsl(var(--geneva-primary)), hsl(var(--geneva-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(210 96% 11%), hsl(215 70% 18%));
+    --gradient-section: linear-gradient(135deg, hsl(210 96% 11%), hsl(215 70% 18%));
+    --gradient-text: linear-gradient(135deg, hsl(var(--geneva-primary)), hsl(var(--geneva-light)));
     
     /* Shadows */
     --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
@@ -39,7 +40,7 @@
     --shadow-md: 0 10px 15px -3px hsl(0 0% 0% / 0.1);
     --shadow-lg: 0 20px 25px -5px hsl(0 0% 0% / 0.1);
     --shadow-xl: 0 25px 50px -12px hsl(0 0% 0% / 0.25);
-    --shadow-glow: 0 0 40px hsl(var(--geneva-accent) / 0.4);
+    --shadow-glow: 0 0 40px hsl(var(--geneva-primary) / 0.4);
     
     /* Animation Timing */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -58,7 +59,7 @@
     --popover: var(--surface);
     --popover-foreground: var(--text-primary);
     --primary: var(--geneva-primary);
-    --primary-foreground: 0 0% 100%;
+    --primary-foreground: 210 96% 11%;
     --secondary: 210 40% 96%;
     --secondary-foreground: var(--text-primary);
     --muted: 210 40% 96%;
@@ -69,7 +70,7 @@
     --destructive-foreground: 0 0% 98%;
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: var(--geneva-accent);
+    --ring: var(--geneva-primary);
   }
 
   .dark {
