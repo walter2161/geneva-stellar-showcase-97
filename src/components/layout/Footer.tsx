@@ -29,13 +29,13 @@ export default function Footer() {
 
         {/* Social Links and Legal */}
         <div className="flex items-center justify-center gap-6 mb-6">
-          <a href="#" className="text-slate-400 hover:text-white transition-colors">
+          <a href="#" className="text-white/70 hover:text-white transition-colors">
             <Instagram size={20} />
           </a>
           
           <Dialog>
             <DialogTrigger asChild>
-              <button className="text-slate-400 hover:text-white transition-colors text-sm">
+              <button className="text-white/70 hover:text-white transition-colors text-sm">
                 Política de Privacidade
               </button>
             </DialogTrigger>
@@ -57,7 +57,7 @@ export default function Footer() {
 
           <Dialog>
             <DialogTrigger asChild>
-              <button className="text-slate-400 hover:text-white transition-colors text-sm">
+              <button className="text-white/70 hover:text-white transition-colors text-sm">
                 LGPD
               </button>
             </DialogTrigger>
@@ -79,13 +79,13 @@ export default function Footer() {
         </div>
 
         <div className="space-y-4">
-          <p className="text-slate-400">
+          <p className="text-white/70">
             © 2025 Geneva Serviços e Facilities. Todos os direitos reservados.
           </p>
           
           {/* Led Marketing Attribution */}
           <div className="flex items-center justify-center gap-2">
-            <span className="text-slate-400 text-sm">by:</span>
+            <span className="text-white/70 text-sm">by:</span>
             <a 
               href="https://ledmarketing.com.br" 
               target="_blank" 

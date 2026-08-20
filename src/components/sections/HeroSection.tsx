@@ -34,7 +34,7 @@ export default function HeroSection() {
                 <span className="text-gradient">Terceirização</span><br />
                 em Excelência
               </h1>
-              <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
+              <p className="text-lg md:text-xl text-white/80 leading-relaxed">
                 Oferecemos serviços terceirizados com foco em qualidade, eficiência, tecnologia e redução de custos para órgãos públicos e empresas privadas.
               </p>
             </div>
@@ -71,30 +71,30 @@ export default function HeroSection() {
               <Building className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl font-bold mb-2">Experiência Comprovada</h3>
-            <p className="text-slate-300 text-sm">
-              Atendemos clientes de alto nível como a Sabesp
-            </p>
-          </div>
-
-          <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
-            <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
-              <Users className="w-6 h-6 text-white" />
+              <p className="text-white/80 text-sm">
+                Atendemos clientes de alto nível como a Sabesp
+              </p>
             </div>
-            <h3 className="text-xl font-bold mb-2">+100 Funcionários</h3>
-            <p className="text-slate-300 text-sm">
-              Equipe qualificada e em constante crescimento
-            </p>
-          </div>
 
-          <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
-            <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
-              <Award className="w-6 h-6 text-white" />
+            <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
+              <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
+                <Users className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-2">+100 Funcionários</h3>
+              <p className="text-white/80 text-sm">
+                Equipe qualificada e em constante crescimento
+              </p>
             </div>
-            <h3 className="text-xl font-bold mb-2">+10 Contratos</h3>
-            <p className="text-slate-300 text-sm">
-              Soluções personalizadas e resultados garantidos
-            </p>
-          </div>
+
+            <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
+              <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
+                <Award className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-2">+10 Contratos</h3>
+              <p className="text-white/80 text-sm">
+                Soluções personalizadas e resultados garantidos
+              </p>
+            </div>
         </div>
       </div>
     </section>
