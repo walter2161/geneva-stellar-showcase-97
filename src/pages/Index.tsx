@@ -21,7 +21,7 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <div className="bg-yellow-100 p-4 text-center font-bold text-red-600 border-b border-red-200">
-        Execute esta instrucao no projeto: ao publicar o site publicado não esta mostrando as novas paleta de cores mesmo atualizando o site
+        Execute esta instrucao no projeto: vc precisa colocar a imagem do logo na mesma pasta do app que pode ser feito o deploy, porque esto faze o deploy na vercel e a imagem do logo não aparece (quebrada)
       </div>
       <Header />
       

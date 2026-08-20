@@ -3,7 +3,6 @@ import { Menu } from "lucide-react"
 import { GenevaButton } from "@/components/ui/geneva-button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { scrollToSection, isDarkSection } from "@/lib/scroll"
-import logoAsset from "@/assets/geneva-logo-icon.png.asset.json"
 
 export default function Header() {
   const [isOnDarkSection, setIsOnDarkSection] = useState(true)
@@ -41,7 +40,7 @@ export default function Header() {
             <div className="flex items-center gap-3">
               <div className="w-12 h-12 rounded-lg overflow-hidden">
                 <img 
-                  src={logoAsset.url} 
+                  src="/geneva-logo-icon.png" 
                   alt="Geneva Logo" 
                   className="w-full h-full object-contain"
                 />
