@@ -16,7 +16,7 @@ export default function HistorySection() {
 
           {/* Content */}
           <div className="space-y-8">
-            <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-accent/10 text-geneva-primary">
+            <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-blue/10 text-geneva-primary">
               Nossa História
             </div>
             

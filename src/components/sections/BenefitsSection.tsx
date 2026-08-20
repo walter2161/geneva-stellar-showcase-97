@@ -15,10 +15,10 @@ export default function BenefitsSection() {
       {/* Background Effects */}
       <div className="absolute inset-0">
         <div className="absolute top-20 left-20 w-64 h-64 rounded-full opacity-20 animate-float" 
-             style={{ background: 'radial-gradient(circle, hsl(174 84% 40% / 0.2), transparent)' }}></div>
+             style={{ background: 'radial-gradient(circle, hsl(39 63% 67% / 0.2), transparent)' }}></div>
         <div className="absolute bottom-20 right-20 w-80 h-80 rounded-full opacity-20 animate-float"
              style={{ 
-               background: 'radial-gradient(circle, hsl(217 91% 60% / 0.2), transparent)',
+               background: 'radial-gradient(circle, hsl(38 72% 71% / 0.2), transparent)',
                animationDelay: '-3s' 
              }}></div>
       </div>
@@ -33,7 +33,7 @@ export default function BenefitsSection() {
         <div className="space-y-6 max-w-4xl mx-auto">
           {benefits.map((benefit, index) => (
             <div key={index} className="glass-dark backdrop-blur-lg border border-white/20 rounded-xl p-6 flex items-center gap-4">
-              <CheckCircle className="w-6 h-6 text-teal-300 flex-shrink-0" />
+              <CheckCircle className="w-6 h-6 text-geneva-light flex-shrink-0" />
               <p className="text-lg text-white">
                 {benefit}
               </p>

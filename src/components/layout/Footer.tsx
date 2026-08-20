@@ -1,35 +1,41 @@
 import { useState } from "react"
 import { Instagram } from "lucide-react"
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
+import logoAsset from "@/assets/geneva-logo-icon.png.asset.json"
 
 export default function Footer() {
   return (
-    <footer className="bg-text-primary text-white py-12">
+    <footer className="text-white py-12" style={{ backgroundColor: '#021233' }}>
       <div className="max-w-7xl mx-auto px-6 text-center">
         {/* Brand */}
         <div className="flex items-center justify-center gap-3 mb-6">
-          <div className="w-10 h-10 rounded-lg overflow-hidden">
+          <div className="w-12 h-12 rounded-lg overflow-hidden">
             <img 
-              src="/lovable-uploads/a71129c9-ec1f-490c-8c0b-88097ef2811c.png" 
+              src={logoAsset.url} 
               alt="Geneva Logo" 
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
           </div>
-          <div>
-            <h2 className="text-xl font-bold">Geneva</h2>
-            <p className="text-xs text-slate-400">Serviços e Facilities</p>
+          <div className="font-montserrat">
+            <h2 className="text-xl font-bold uppercase tracking-wide">Geneva</h2>
+            <small 
+              className="block text-[8px] font-medium uppercase tracking-[0.22em]"
+              style={{ color: '#E1B972' }}
+            >
+              Serviços e Facilities
+            </small>
           </div>
         </div>
 
         {/* Social Links and Legal */}
         <div className="flex items-center justify-center gap-6 mb-6">
-          <a href="#" className="text-slate-400 hover:text-white transition-colors">
+          <a href="#" className="text-white/70 hover:text-white transition-colors">
             <Instagram size={20} />
           </a>
           
           <Dialog>
             <DialogTrigger asChild>
-              <button className="text-slate-400 hover:text-white transition-colors text-sm">
+              <button className="text-white/70 hover:text-white transition-colors text-sm">
                 Política de Privacidade
               </button>
             </DialogTrigger>
@@ -51,7 +57,7 @@ export default function Footer() {
 
           <Dialog>
             <DialogTrigger asChild>
-              <button className="text-slate-400 hover:text-white transition-colors text-sm">
+              <button className="text-white/70 hover:text-white transition-colors text-sm">
                 LGPD
               </button>
             </DialogTrigger>
@@ -73,13 +79,13 @@ export default function Footer() {
         </div>
 
         <div className="space-y-4">
-          <p className="text-slate-400">
+          <p className="text-white/70">
             © 2025 Geneva Serviços e Facilities. Todos os direitos reservados.
           </p>
           
           {/* Led Marketing Attribution */}
           <div className="flex items-center justify-center gap-2">
-            <span className="text-slate-400 text-sm">by:</span>
+            <span className="text-white/70 text-sm">by:</span>
             <a 
               href="https://ledmarketing.com.br" 
               target="_blank" 

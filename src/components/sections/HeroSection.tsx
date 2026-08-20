@@ -10,10 +10,10 @@ export default function HeroSection() {
       <div className="absolute inset-0">
         {/* Floating blur elements */}
         <div className="absolute top-20 left-20 w-72 h-72 rounded-full opacity-20 animate-float" 
-             style={{ background: 'radial-gradient(circle, hsl(174 84% 40% / 0.3), transparent)' }}></div>
+             style={{ background: 'radial-gradient(circle, hsl(39 63% 67% / 0.3), transparent)' }}></div>
         <div className="absolute bottom-20 right-20 w-96 h-96 rounded-full opacity-20 animate-float"
              style={{ 
-               background: 'radial-gradient(circle, hsl(217 91% 60% / 0.3), transparent)',
+               background: 'radial-gradient(circle, hsl(38 72% 71% / 0.3), transparent)',
                animationDelay: '-3s' 
              }}></div>
       </div>
@@ -34,7 +34,7 @@ export default function HeroSection() {
                 <span className="text-gradient">Terceirização</span><br />
                 em Excelência
               </h1>
-              <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
+              <p className="text-lg md:text-xl text-white/80 leading-relaxed">
                 Oferecemos serviços terceirizados com foco em qualidade, eficiência, tecnologia e redução de custos para órgãos públicos e empresas privadas.
               </p>
             </div>
@@ -71,30 +71,30 @@ export default function HeroSection() {
               <Building className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl font-bold mb-2">Experiência Comprovada</h3>
-            <p className="text-slate-300 text-sm">
-              Atendemos clientes de alto nível como a Sabesp
-            </p>
-          </div>
-
-          <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
-            <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
-              <Users className="w-6 h-6 text-white" />
+              <p className="text-white/80 text-sm">
+                Atendemos clientes de alto nível como a Sabesp
+              </p>
             </div>
-            <h3 className="text-xl font-bold mb-2">+100 Funcionários</h3>
-            <p className="text-slate-300 text-sm">
-              Equipe qualificada e em constante crescimento
-            </p>
-          </div>
 
-          <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
-            <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
-              <Award className="w-6 h-6 text-white" />
+            <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
+              <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
+                <Users className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-2">+100 Funcionários</h3>
+              <p className="text-white/80 text-sm">
+                Equipe qualificada e em constante crescimento
+              </p>
             </div>
-            <h3 className="text-xl font-bold mb-2">+10 Contratos</h3>
-            <p className="text-slate-300 text-sm">
-              Soluções personalizadas e resultados garantidos
-            </p>
-          </div>
+
+            <div className="glass-dark backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover-lift">
+              <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mb-4 mx-auto">
+                <Award className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-2">+10 Contratos</h3>
+              <p className="text-white/80 text-sm">
+                Soluções personalizadas e resultados garantidos
+              </p>
+            </div>
         </div>
       </div>
     </section>

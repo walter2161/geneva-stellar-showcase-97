@@ -61,28 +61,7 @@ export default function Header() {
               <a 
                 href="#sobre" 
                 onClick={(e) => handleNavClick(e, 'sobre')}
-                className={`font-medium transition-colors ${isOnDarkSection ? 'text-white/80 hover:text-white' : 'text-text-secondary hover:text-geneva-accent'}`}
-              >
-                Sobre
-              </a>
-              <a 
-                href="#servicos" 
-                onClick={(e) => handleNavClick(e, 'servicos')}
-                className={`font-medium transition-colors ${isOnDarkSection ? 'text-white/80 hover:text-white' : 'text-text-secondary hover:text-geneva-accent'}`}
-              >
-                Serviços
-              </a>
-              <a 
-                href="#valores" 
-                onClick={(e) => handleNavClick(e, 'valores')}
-                className={`font-medium transition-colors ${isOnDarkSection ? 'text-white/80 hover:text-white' : 'text-text-secondary hover:text-geneva-accent'}`}
-              >
-                Valores
-              </a>
-              <a 
-                href="#contato" 
-                onClick={(e) => handleNavClick(e, 'contato')}
-                className={`font-medium transition-colors ${isOnDarkSection ? 'text-white/80 hover:text-white' : 'text-text-secondary hover:text-geneva-accent'}`}
+                className={`font-medium transition-colors ${isOnDarkSection ? 'text-white/80 hover:text-white' : 'text-text-secondary hover:text-geneva-primary'}`}
               >
                 Contato
               </a>

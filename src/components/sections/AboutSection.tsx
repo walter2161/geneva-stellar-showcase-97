@@ -29,12 +29,12 @@ export default function AboutSection() {
 
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6 pt-8">
-              <div className="text-center p-6 bg-teal-50 rounded-2xl hover-lift">
-                <div className="text-3xl font-bold text-geneva-accent mb-2">2022</div>
+              <div className="text-center p-6 bg-geneva-blue/10 rounded-2xl hover-lift">
+                <div className="text-3xl font-bold text-geneva-primary mb-2">2022</div>
                 <div className="text-text-secondary text-sm">Fundação</div>
               </div>
-              <div className="text-center p-6 bg-teal-50 rounded-2xl hover-lift">
-                <div className="text-3xl font-bold text-geneva-accent mb-2">+100</div>
+              <div className="text-center p-6 bg-geneva-blue/10 rounded-2xl hover-lift">
+                <div className="text-3xl font-bold text-geneva-primary mb-2">+100</div>
                 <div className="text-text-secondary text-sm">Colaboradores</div>
               </div>
             </div>

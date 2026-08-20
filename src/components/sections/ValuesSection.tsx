@@ -38,7 +38,7 @@ export default function ValuesSection() {
     <section className="py-24">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-accent/10 text-geneva-primary mb-6">
+          <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-blue/10 text-geneva-primary mb-6">
             Nossos Princípios
           </div>
           <h2 id="valores" className="text-3xl md:text-5xl font-bold text-text-primary">

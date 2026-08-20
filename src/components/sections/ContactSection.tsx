@@ -29,7 +29,7 @@ export default function ContactSection() {
     <section id="contato" className="py-24">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-accent/10 text-geneva-primary mb-6">
+          <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-blue/10 text-geneva-primary mb-6">
             Entre em Contato
           </div>
           <h2 className="text-3xl md:text-5xl font-bold text-text-primary mb-4">
@@ -87,14 +87,14 @@ export default function ContactSection() {
                   name="nome"
                   placeholder="Nome"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-accent focus:border-transparent"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-primary focus:border-transparent"
                 />
                 <input
                   type="email"
                   name="email"
                   placeholder="Email"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-accent focus:border-transparent"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-primary focus:border-transparent"
                 />
               </div>
               
@@ -102,14 +102,14 @@ export default function ContactSection() {
                 type="tel"
                 name="telefone"
                 placeholder="Telefone"
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-accent focus:border-transparent"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-primary focus:border-transparent"
               />
               
               <input
                 type="text"
                 name="empresa"
                 placeholder="Empresa"
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-accent focus:border-transparent"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-primary focus:border-transparent"
               />
               
               <textarea
@@ -117,7 +117,7 @@ export default function ContactSection() {
                 placeholder="Mensagem"
                 rows={4}
                 required
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-accent focus:border-transparent resize-vertical"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-geneva-primary focus:border-transparent resize-vertical"
               />
               
               <GenevaButton variant="primary" size="form" type="submit">
