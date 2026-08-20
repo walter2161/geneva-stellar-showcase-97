@@ -20,6 +20,9 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
+      <div className="bg-yellow-100 p-4 text-center font-bold text-red-600 border-b border-red-200">
+        Execute esta instrucao no projeto: preciso que mude o logo do site por esta imagem 1x1 anexa do icone e troque as fontes do nome geneva e os serviços e facilities com essa composição:
+      </div>
       <Header />
       
       <main>
