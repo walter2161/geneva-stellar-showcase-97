@@ -10,10 +10,10 @@ export default function HeroSection() {
       <div className="absolute inset-0">
         {/* Floating blur elements */}
         <div className="absolute top-20 left-20 w-72 h-72 rounded-full opacity-20 animate-float" 
-             style={{ background: 'radial-gradient(circle, hsl(174 84% 40% / 0.3), transparent)' }}></div>
+             style={{ background: 'radial-gradient(circle, hsl(39 63% 67% / 0.3), transparent)' }}></div>
         <div className="absolute bottom-20 right-20 w-96 h-96 rounded-full opacity-20 animate-float"
              style={{ 
-               background: 'radial-gradient(circle, hsl(217 91% 60% / 0.3), transparent)',
+               background: 'radial-gradient(circle, hsl(38 72% 71% / 0.3), transparent)',
                animationDelay: '-3s' 
              }}></div>
       </div>

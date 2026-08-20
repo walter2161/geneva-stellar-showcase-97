@@ -33,7 +33,7 @@ export default function ServicesSection() {
     <section id="servicos" className="py-24">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-accent/10 text-geneva-primary mb-6">
+          <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-geneva-blue/10 text-geneva-primary mb-6">
             Nossas Especialidades
           </div>
           <h2 className="text-3xl md:text-5xl font-bold text-text-primary max-w-4xl mx-auto leading-tight">
@@ -44,7 +44,7 @@ export default function ServicesSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
           {services.map((service, index) => (
             <div key={index} className="bg-white rounded-2xl p-6 shadow-lg hover-lift text-center group">
-              <div className="w-16 h-16 bg-slate-100 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:bg-geneva-accent transition-colors duration-300">
+              <div className="w-16 h-16 bg-geneva-blue/10 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:bg-geneva-primary transition-colors duration-300">
                 <service.icon className="w-8 h-8 text-text-secondary group-hover:text-white transition-colors duration-300" />
               </div>
               <h3 className="text-xl font-bold text-text-primary mb-4">
@@ -53,7 +53,7 @@ export default function ServicesSection() {
               <p className="text-text-secondary text-sm mb-4 leading-relaxed">
                 {service.description}
               </p>
-              <p className="text-geneva-accent font-semibold text-sm">
+              <p className="text-geneva-primary font-semibold text-sm">
                 E mais!
               </p>
             </div>
