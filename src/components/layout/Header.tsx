@@ -39,7 +39,7 @@ export default function Header() {
           <div className="flex items-center justify-between">
             {/* Brand */}
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg overflow-hidden">
+              <div className="w-12 h-12 rounded-lg overflow-hidden">
                 <img 
                   src={logoAsset.url} 
                   alt="Geneva Logo" 
@@ -47,8 +47,13 @@ export default function Header() {
                 />
               </div>
               <div className="font-montserrat">
-                <h2 className={`text-xl font-extrabold uppercase tracking-wide transition-colors ${isOnDarkSection ? 'text-white' : 'text-text-primary'}`}>Geneva</h2>
-                <small className={`block text-[10px] font-medium uppercase tracking-[0.2em] transition-colors ${isOnDarkSection ? 'text-white/90' : 'text-text-secondary'}`}>Serviços e Facilities</small>
+                <h2 className={`text-xl font-bold uppercase tracking-wide transition-colors ${isOnDarkSection ? 'text-white' : 'text-text-primary'}`}>Geneva</h2>
+                <small 
+                  className="block text-[8px] font-medium uppercase tracking-[0.22em]"
+                  style={{ color: '#E1B972' }}
+                >
+                  Serviços e Facilities
+                </small>
               </div>
             </div>
 
