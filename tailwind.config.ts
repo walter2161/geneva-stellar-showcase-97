@@ -57,6 +57,7 @@ export default {
 					foreground: 'hsl(var(--card-foreground))'
 				},
 				geneva: {
+					blue: 'hsl(var(--geneva-blue))',
 					primary: 'hsl(var(--geneva-primary))',
 					'primary-dark': 'hsl(var(--geneva-primary-dark))',
 					accent: 'hsl(var(--geneva-accent))',
