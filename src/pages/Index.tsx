@@ -20,9 +20,6 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
-      <div className="bg-yellow-100 p-4 text-center font-bold text-red-600 border-b border-red-200">
-        Execute esta instrucao no projeto: continua sem os links Sobre\nServiços\nValores\nContato
-      </div>
       <Header />
       
       <main>
