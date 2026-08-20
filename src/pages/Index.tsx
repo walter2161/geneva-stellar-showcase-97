@@ -21,7 +21,7 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <div className="bg-yellow-100 p-4 text-center font-bold text-red-600 border-b border-red-200">
-        Execute esta instrucao no projeto: vc precisa colocar a imagem do logo na mesma pasta do app que pode ser feito o deploy, porque esto faze o deploy na vercel e a imagem do logo não aparece (quebrada)
+        Execute esta instrucao no projeto: no cabeçalho por algum motivo vc tirou os outros links Sobre\nServiços\nValores\nsó esta o contato, corrija isso
       </div>
       <Header />
       
