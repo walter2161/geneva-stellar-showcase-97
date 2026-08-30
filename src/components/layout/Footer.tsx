@@ -80,7 +80,7 @@ export default function Footer() {
 
         <div className="space-y-4">
           <p className="text-white/70">
-            © 2025 Geneva Serviços e Facilities. Todos os direitos reservados.
+            © 2026 Geneva Serviços e Facilities. Todos os direitos reservados.
           </p>
           
           {/* Attribution */}
