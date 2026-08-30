@@ -1,0 +1,11 @@
+<svg width="1000" height="360" viewBox="0 0 1000 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="360" fill="#000000"/>
+  <g transform="translate(20,40)">
+    <circle cx="120" cy="140" r="110" fill="#D8F83A"/>
+    <path d="M54 150C54 103.5 91.5 66 138 66H165C176.046 66 185 74.9543 185 86C185 97.0457 176.046 106 165 106H138C113.595 106 94 125.595 94 150C94 174.405 113.595 194 138 194H165C176.046 194 185 202.955 185 214C185 225.045 176.046 234 165 234H138C91.5 234 54 196.5 54 150Z" fill="#000000"/>
+    <path d="M232 92C280 62 332 62 380 92C408 110 434 116 468 116C492 116 512 108 528 92V222C512 208 492 200 468 200C434 200 408 206 380 224C332 254 280 254 232 224C252 212 266 196 274 170C264 196 252 212 232 92Z" fill="#FFFFFF" fill-opacity="0.9"/>
+  </g>
+  <g transform="translate(600,110)">
+    <text x="0" y="110" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" fill="#FFFFFF" letter-spacing="2">MrSites</text>
+  </g>
+</svg>

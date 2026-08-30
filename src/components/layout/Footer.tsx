@@ -83,20 +83,41 @@ export default function Footer() {
             © 2025 Geneva Serviços e Facilities. Todos os direitos reservados.
           </p>
           
-          {/* Led Marketing Attribution */}
-          <div className="flex items-center justify-center gap-2">
-            <span className="text-white/70 text-sm">by:</span>
-            <a 
-              href="https://ledmarketing.com.br" 
-              target="_blank" 
+          {/* Attribution */}
+          <div className="flex items-center justify-center gap-2.5 text-sm text-white/70">
+            <span className="text-xs uppercase tracking-[0.18em]">by:</span>
+
+            <a
+              href="https://ledmarketing.com.br"
+              target="_blank"
               rel="noopener noreferrer"
               className="hover:opacity-80 transition-opacity"
+              aria-label="LEDM"
             >
-              <img 
-                src="/lovable-uploads/431aa2a6-9f71-4807-9729-4a73589945d7.png" 
-                alt="Led Marketing" 
-                className="h-6 w-auto"
+              <img
+                src="/lovable-uploads/assinatura-ledm.png"
+                alt="LEDM"
+                className="h-7 w-auto"
               />
+            </a>
+
+            <span className="text-white/60 text-base font-light">/</span>
+
+            <a
+              href="https://mrsites.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 hover:opacity-80 transition-opacity"
+              aria-label="Mr.Sites"
+            >
+              <img
+                src="/lovable-uploads/mr-sites-logo.png"
+                alt="Mr.Sites"
+                className="h-7 w-auto"
+              />
+              <span className="font-montserrat text-[14px] font-semibold tracking-[0.08em] text-white">
+                Mr.Sites
+              </span>
             </a>
           </div>
         </div>
