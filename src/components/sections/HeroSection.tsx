@@ -1,7 +1,6 @@
 import { Building, Users, Award } from "lucide-react"
 import { GenevaButton } from "@/components/ui/geneva-button"
 import { scrollToSection } from "@/lib/scroll"
-import ImageCarousel from "./ImageCarousel"
 
 export default function HeroSection() {
   return (
@@ -59,8 +58,12 @@ export default function HeroSection() {
           </div>
 
           {/* Image Column */}
-          <div className="relative h-96 lg:h-[500px]">
-            <ImageCarousel />
+          <div className="relative flex items-center justify-center">
+            <img
+              src="/hero-geneva.jpg"
+              alt="Geneva Serviços e Facilities"
+              className="w-full max-w-[500px] aspect-square object-cover rounded-3xl shadow-2xl"
+            />
           </div>
         </div>
 
